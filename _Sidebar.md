@@ -1,4 +1,4 @@
-  * [ΕΠΙΣΚΟΠΗΣΗ](https://github.com/keybraker/Computer-Science-Department-Wiki/wiki/%CE%95%CE%A0%CE%99%CE%A3%CE%9A%CE%9F%CE%A0%CE%97%CE%A3%CE%97)
+  * [HOME](https://github.com/keybraker/Computer-Science-Department-Wiki/wiki)
   * ΧΡΟΝΟΔΙΑΓΡΑΜΜΑ
     * [1 ΕΤΟΣ](https://github.com/keybraker/Computer-Science-Department-Wiki/wiki/1-%CE%95%CE%A4%CE%9F%CE%A3)
     * [2 ΕΤΟΣ](https://github.com/keybraker/Computer-Science-Department-Wiki/wiki/2-%CE%95%CE%A4%CE%9F%CE%A3)
